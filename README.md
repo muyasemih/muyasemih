@@ -1,36 +1,15 @@
-# Hi, I'm Yener 👋
+# Yener Topal
 
-3rd-year Software Engineering student focused on **backend development with C# and .NET**, building **multiplayer games** in Unity, and exploring **local AI** applications.
+In [Chaos of Boxes](https://github.com/muyasemih/chaos-of-boxes), 2–4 players scramble for weapons from falling crates and try to be the last one standing. Steamworks identity verification is pending. This Unity game for Windows is my main personal project. Its [multiplayer write-up](https://github.com/muyasemih/chaos-of-boxes#jumping-from-a-moving-platform) follows a jump from a moving platform to explain client-side prediction and reconciliation with the host.
 
-### 🛠️ Tech Stack
+I'm a third-year Software Engineering student at Atılım University looking for software engineering and C#/.NET internships.
 
-**Languages:** C#, C, C++, SQL, Python (basic)  
-**Backend:** ASP.NET Core, Entity Framework Core, SQL Server, REST APIs  
-**Game Dev:** Unity 6, Mirror, Steamworks  
-**Tools:** Docker, Git, GitHub Actions, Ollama, AI-assisted development
+## Software projects
 
-### 🚀 Featured Projects
+**[TicketApp](https://github.com/muyasemih/TicketApp)** — An event ticketing platform built during my internship. The checkout flow validates seat reservations and handles concurrent updates, including refunds for simulated payments when an order cannot be completed.
 
-**[TicketApp](https://github.com/muyasemih/TicketApp)** — Full-stack event ticketing platform
-- ASP.NET Core Web API with Entity Framework Core and SQL Server
-- JWT authentication with role-based access (Admin/User), BCrypt password hashing
-- Angular frontend (AI-assisted), Dockerized, CI pipeline on GitHub Actions
+**[MuyaAI](https://github.com/muyasemih/MuyaAI)** — A local AI assistant built with ASP.NET Core and Ollama, with PDF chat, optional web search, and weather data from Open-Meteo.
 
-**[MuyaAI](https://github.com/muyasemih/MuyaAI)** — Privacy-friendly local AI assistant
-- Chat with local LLMs via Ollama, ask questions about PDFs (RAG)
-- Optional web search through self-hosted SearXNG, live weather via Open-Meteo
+## Other games
 
-### 🎮 Games
-
-| Game | Description | Tech |
-|---|---|---|
-| **[Elemental Brawler](https://github.com/muyasemih/elemental-brawler)** | Online 2D platform fighter with 10 elemental heroes · _coming to Steam_ | Unity 6, C#, Mirror, Steam |
-| **[Chaos of Boxes](https://github.com/muyasemih/chaos-of-boxes)** | Physics party brawler with custom netcode & client prediction · _coming to Steam_ | Unity 6, C#, UDP, Steam |
-| **[One Bullet](https://github.com/muyasemih/one-bullet)** | Arena shooter where your only bullet is a boomerang | Browser game (AI-assisted) |
-| **[Yankı](https://github.com/muyasemih/yanki)** | Stealth-horror game: see through darkness with echolocation | Browser game (AI-assisted) |
-
-<sub>Game repositories are showcases — source code is private.</sub>
-
-### 🎯 Currently
-
-Looking for a **software engineering internship** · Learning system design and cloud
+[Elemental Brawler](https://github.com/muyasemih/elemental-brawler) is an online fighter with 10 elemental heroes. In [One Bullet](https://github.com/muyasemih/one-bullet), you recall your only bullet to hit enemies on its return trip. In [Yankı](https://github.com/muyasemih/yanki), sound reveals the maze and draws creatures toward you.
